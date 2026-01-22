@@ -1,16 +1,28 @@
-## Hi there 👋
+Hey 👋 I Am Shivam Bhandari
 
-<!--
-**Shivambhandarii/shivambhandarii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌟 About me:
 
-Here are some ideas to get you started:
+- 🎓 Final Year Student at **IIT Roorkee**
+- 📊 Aspiring **Data Analyst & Product Management Enthusiast**
+- 🧠 Interested in **data-driven decision making & product strategy**
+- 🚀 Currently learning **Data Analytics, SQL, Python & Product Thinking**
+- 📈 Passionate about turning data into insights and building impactful products
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+🛠️ Skills
+
+- Excel (Advanced)
+- SQL
+- Python (Pandas, NumPy)
+- Power BI
+- Tableau
+- Data Visualization
+- Product Strategy
+- PRD & User Stories
+- Market Research
+- Competitive Analysis
+
+---
+
+✨ Always learning, always growing 🚀
